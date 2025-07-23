@@ -1,0 +1,69 @@
+{% load static %}
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Order List</title>
+  <link rel="stylesheet" href="{% static 'styles.css' %}">
+</head>
+<body>
+  <div class="container">
+    <h1>Order List</h1>
+    <table>
+      <thead>
+        <tr>
+          <th>Order ID</th>
+          <th>Customer Name</th>
+          <th>Item</th>
+          <th>Quantity</th>
+          <th>Status</th>
+        
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td>#1001</td>
+          <td>Amit Kumar</td>
+          <td>Paneer Biryani</td>
+          <td>2</td>
+          <td><span class="status pending">Pending</span></td>
+        </tr>
+        <tr>
+          <td>#1002</td>
+          <td>Riya Sharma</td>
+          <td>Veg Thali</td>
+          <td>1</td>
+          <td><span class="status delivered">Delivered</span></td>
+        </tr>
+        <tr>
+          <td>#1003</td>
+          <td>Ramesh Patel</td>
+          <td>Butter Naan</td>
+          <td>4</td>
+          <td><span class="status preparing">Preparing</span></td>
+        </tr>
+        <tr>
+          <td>#1004</td>
+          <td>Sneha Joshi</td>
+          <td>Chicken Curry</td>
+          <td>1</td>
+          <td><span class="status cancelled">Cancelled</span></td>
+          <tr>
+            <td></td>
+            <td></td>
+            <th class='center'>This data added by using render function to template</th>
+        </tr>
+           <tr>
+          <td>{{data.0.orderid}}</td>
+          <td>{{data.0.customername}}</td>
+          <td>{{data.0.item}}</td>
+          <td>{{data.0.quantity}}</td>
+          <td><span class="status preparing">{{data.0.status}}</span></td>
+        </tr>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+</body>
+</html>

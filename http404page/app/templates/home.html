@@ -1,0 +1,69 @@
+{% load static %}
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Flipkart Clone</title>
+    <link rel="stylesheet" href="{% static 'flipkart.css'%}">
+</head>
+<body>
+
+    <!-- Navbar -->
+    <header>
+        <div class="navbar">
+            <div class="logo">Flipkart</div>
+            <input type="text" placeholder="Search for products, brands and more">
+            <button>Search</button>
+            <div class="nav-links">
+                <a href="#">Login</a>
+                <a href="#">Become a Seller</a>
+                <a href="#">More</a>
+                <a href="#">Cart</a>
+            </div>
+        </div>
+    </header>
+
+    <!-- Categories -->
+    <section class="categories">
+        <div>Mobiles</div>
+        <div>Fashion</div>
+        <div>Electronics</div>
+        <div>Home</div>
+        <div>Appliances</div>
+        <div>Beauty</div>
+        <div>Grocery</div>
+    </section>
+
+    <!-- Banner -->
+    <section class="banner">
+        <img src="https://via.placeholder.com/1200x300?text=Flipkart+Banner" alt="Banner">
+    </section>
+
+    <!-- Product Row -->
+    <section class="products">
+        <h2>Best of Electronics</h2>
+        <div class="product-row">
+            <div class="product-card">
+                <img src="https://via.placeholder.com/150" alt="Product">
+                <p>Product 1</p>
+                <span>₹999</span>
+            </div>
+            <div class="product-card">
+                <img src="https://via.placeholder.com/150" alt="Product">
+                <p>Product 2</p>
+                <span>₹1499</span>
+            </div>
+            <div class="product-card">
+                <img src="https://via.placeholder.com/150" alt="Product">
+                <p>Product 3</p>
+                <span>₹799</span>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <p>&copy; 2025 Flipkart Clone | Designed for Practice</p>
+    </footer>
+
+</body>
+</html>

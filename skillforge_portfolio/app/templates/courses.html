@@ -1,0 +1,54 @@
+{% extends "base.html"%}
+{% load static %}
+{% block content%}
+
+<section class="courses-hero">
+    <div class="container">
+      <h2>Explore Our Courses</h2>
+      <p>{{course.0.description}}</p>
+    </div>
+  </section>
+
+  <section class="courses-section">
+    <div class="container scrollable">
+      <div class="course-card">
+        <i class="fas fa-code fa-2x"></i>
+        <h4>Full Stack Development</h4>
+        <p>Learn HTML, CSS, JavaScript, React, and Django. Build real-world web applications.</p>
+      </div>
+
+      <div class="course-card">
+        <i class="fas fa-database fa-2x"></i>
+        <h4>{{course.0.course_name}}</h4>
+        <p>Master Python, Pandas, Machine Learning, and Big Data tools like Spark and Hadoop.</p>
+      </div>
+
+      <div class="course-card">
+        <i class="fas fa-cloud fa-2x"></i>
+        <h4>Cloud Computing</h4>
+        <p>Get hands-on with AWS, Docker, and Kubernetes for real deployment scenarios.</p>
+      </div>
+
+      <div class="course-card">
+        <i class="fas fa-shield-alt fa-2x"></i>
+        <h4>Cyber Security</h4>
+        <p>Understand vulnerabilities, threat detection, and ethical hacking with live labs.</p>
+      </div>
+
+      <div class="course-card">
+        <i class="fas fa-robot fa-2x"></i>
+        <h4>AI & Machine Learning</h4>
+        <p>Dive into deep learning, neural networks, and NLP using TensorFlow and PyTorch.</p>
+      </div>
+
+      <div class="course-card">
+        <i class="fas fa-chart-line fa-2x"></i>
+        <h4>Business Analytics</h4>
+        <p>Learn data-driven decision making using Excel, Power BI, and SQL analytics.</p>
+      </div>
+    </div>
+  </section>
+
+{% endblock content%}
+
+  

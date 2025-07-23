@@ -1,0 +1,40 @@
+{% load static %}
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>GitHub Home</title>
+    <link rel="stylesheet" href="{% static 'github.css'%}">
+</head>
+<body>
+
+    <header>
+        <div class="logo">GitHub</div>
+        <nav>
+            <a href="#">Pull requests</a>
+            <a href="#">Issues</a>
+            <a href="#">Marketplace</a>
+            <a href="#">Explore</a>
+        </nav>
+    </header>
+
+    <div class="container">
+        <aside class="sidebar">
+            <h2>Ramesh</h2>
+            <p>@sathyavathi122</p>
+        </aside>
+
+        <main class="main-content">
+            <h2>Posts</h2>
+            {% for item in data%}
+            <div class="repo">
+                <h3><a href="#">{{item.name}}</a></h3>
+                <p>{{item.project}}</p>
+            </div>
+            {% endfor %}
+           
+        </main>
+    </div>
+
+</body>
+</html>

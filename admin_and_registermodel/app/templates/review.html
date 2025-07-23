@@ -1,0 +1,25 @@
+{% load static %}
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Book Reviews</title>
+    <link rel="stylesheet" href="{% static 'review.css' %}">
+</head>
+<body>
+    <div class="container">
+        <h1>📚 Book Reviews</h1>
+       
+        {% for review in data %}
+        <div class="card">
+           <img src="{{ review.book_img.url }}" alt="{{ review.book_title }} "/>
+            <div class="card-content">
+                <h2>{{ review.book_title }}</h2>
+                <h4>By {{ review.author_name }}</h4>
+                <p>{{ review.review_text }}</p>
+            </div>
+        </div>
+        {% endfor %}
+    </div>
+</body>
+</html>

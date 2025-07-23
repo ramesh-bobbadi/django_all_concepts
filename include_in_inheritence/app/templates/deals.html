@@ -1,0 +1,42 @@
+{% extends "base.html" %} {% load static %} {% block section %}
+<section class="deal-banner">
+  <h2>Flash Sale - Up to 70% OFF!</h2>
+  <p>Limited Time Offers. Don't Miss Out!</p>
+</section>
+
+<section class="deal-section" style={'display:flex'}>
+  <div class="deal-card">
+    <img
+      src="https://m.media-amazon.com/images/I/81kDmUnxBdL._AC_UY327_FMwebp_QL65_.jpg"
+      alt="Product 1"
+    />
+    <h4>Smartphone</h4>
+    <h3>Wireless Earbuds</h3>
+    <p>
+      <span class="old-price">₹3000</span> <span class="new-price">₹1499</span>
+    </p>
+  </div>
+  <div class="deal-card">
+    <img
+      src="https://m.media-amazon.com/images/I/71bUXVCt5EL._AC_UY327_FMwebp_QL65_.jpg"
+      alt="Product 2"
+    />
+    <h4>Headphones</h4>
+    <p>
+      <span class="old-price">₹1000</span> <span class="new-price">₹599</span>
+    </p>
+  </div>
+  <div class="deal-card">
+    <img
+      src="https://m.media-amazon.com/images/I/71bagLp2sXL._AC_UY327_FMwebp_QL65_.jpg"
+      alt="Product 3"
+    />
+    <h4>Laptop</h4>
+    <p>
+      <span class="old-price">₹50000</span>
+      <span class="new-price">₹39999</span>
+    </p>
+  </div>
+</section>
+
+{% endblock section %}

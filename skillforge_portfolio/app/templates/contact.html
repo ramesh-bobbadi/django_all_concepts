@@ -1,0 +1,44 @@
+{% extends "base.html"%}
+{% load static %}
+{% block content %}
+
+<section class="contact-hero">
+    <div class="container">
+      <h2>Get in Touch</h2>
+      <p>We'd love to hear from you. Fill out the form below to reach us.</p>
+    </div>
+  </section>
+
+  <section class="contact-form-section">
+    <div class="container form-wrapper">
+      <form action="#" method="POST" class="contact-form">
+        <div class="input-group">
+          <label for="name"><i class="fas fa-user"></i> Full Name</label>
+          <input type="text" id="name" name="name" required />
+        </div>
+        <div class="input-group">
+          <label for="email"><i class="fas fa-envelope"></i> Email</label>
+          <input type="email" id="email" name="email" required />
+        </div>
+        <div class="input-group">
+          <label for="subject"><i class="fas fa-tag"></i> Subject</label>
+          <input type="text" id="subject" name="subject" required />
+        </div>
+        <div class="input-group">
+          <label for="message"><i class="fas fa-comment-dots"></i> Message</label>
+          <textarea id="message" name="message" rows="6" required></textarea>
+        </div>
+        <button type="submit" class="submit-btn" onclick="showAlert()">Send Message</button>
+      </form>
+    </div>
+  </section>
+  <script>
+    function showAlert() {
+      alert("Message sent successfully!");
+
+    }
+  </script>
+
+{% endblock content %}
+
+  

@@ -1,0 +1,52 @@
+{% extends "base.html" %}
+{% load static %}
+
+{% block content %}
+<!-- Hero Section -->
+  <section class="hero">
+    <div class="hero-content">
+      <h2>{{data.0.title}}</h2>
+      <p>Join thousands of learners and gain practical knowledge in programming, data science, and more.</p>
+      <a href="#" class="btn">Explore Courses</a>
+    </div>
+  </section>
+
+  <!-- Scrollable Course Info -->
+  <section class="courses-scroll">
+    <h3>Top Courses</h3>
+    <div class="course-container">
+      <div class="course-card">Python for Beginners</div>
+      <div class="course-card">Frontend with React</div>
+      <div class="course-card">Data Analysis with Pandas</div>
+      <div class="course-card">Machine Learning 101</div>
+      <div class="course-card">Full Stack Development</div>
+    </div>
+  </section>
+
+  <!-- Features Section -->
+  <section class="features">
+    <div class="container">
+      <h3>Why Choose SkillForge?</h3>
+      <div class="feature-grid">
+        <div class="feature-item">
+          <i class="fas fa-chalkboard-teacher fa-2x"></i>
+          <h4>Expert Instructors</h4>
+          <p>Learn from real-world professionals and mentors.</p>
+        </div>
+        <div class="feature-item">
+          <i class="fas fa-laptop-code fa-2x"></i>
+          <h4>Hands-on Projects</h4>
+          <p>Build real projects to showcase your skills to employers.</p>
+        </div>
+        <div class="feature-item">
+          <i class="fas fa-briefcase fa-2x"></i>
+          <h4>Career Support</h4>
+          <p>Get resume reviews, mock interviews, and placement help.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+
+{% endblock content %}
+  

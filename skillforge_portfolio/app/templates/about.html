@@ -1,0 +1,42 @@
+{% extends 'base.html'%}
+
+{% load static %}
+
+{% block content %}
+ <section class="about-hero">
+    <div class="container">
+      <h2>About SkillForge</h2>
+      <p>{{data.0.description}}</p>
+    </div>
+  </section>
+
+  <section class="mission">
+    <div class="container">
+      <h3>Our Mission</h3>
+      <p>To make high-quality technical education accessible and affordable, enabling learners around the world to unlock their full potential.</p>
+      <h4>{{data.0.tagline}}</h4>
+    </div>
+  </section>
+
+  <section class="values">
+    <div class="container">
+      <h3>Our Core Values</h3>
+      <div class="values-grid">
+        <div class="value-card">
+          <i class="fas fa-users"></i>
+          <h4>Community</h4>
+          <p>We grow stronger together through collaboration and shared learning.</p>
+        </div>
+        <div class="value-card">
+          <i class="fas fa-brain"></i>
+          <h4>Innovation</h4>
+          <p>We adapt fast and embrace emerging technology to stay ahead of the curve.</p>
+        </div>
+        <div class="value-card">
+          <i class="fas fa-certificate"></i>
+          <h4>Excellence</h4>
+          <p>We deliver top-tier content and strive for the highest quality in all we do.</p>
+        </div>
+      </div>
+    </div>
+  </section>{% endblock content %}

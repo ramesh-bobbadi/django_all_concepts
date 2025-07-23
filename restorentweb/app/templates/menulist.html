@@ -1,0 +1,67 @@
+{% load static %}
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Menu - Delish Dine</title>
+  <link rel="stylesheet" href="{% static 'styles.css' %}" />
+</head>
+<body>
+
+  <div class="menu-header">
+    <h1>🍴 Our Menu</h1>
+    <p>Explore the dishes that make us unforgettable</p>
+  </div>
+
+  <div class="menu-container">
+    <table class="menu-table">
+      <thead>
+        <tr>
+          <th>Image</th>
+          <th>Dish</th>
+          <th>Description</th>
+          <th>Price</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr class="fade-in">
+          <td><img src="https://images.unsplash.com/photo-1600891964599-f61ba0e24092" alt="Pasta"></td>
+          <td>Spaghetti Alfredo</td>
+          <td>Creamy white sauce pasta with herbs</td>
+          <td>₹299</td>
+        </tr>
+        <tr class="fade-in delay1">
+          <td><img src="https://images.unsplash.com/photo-1604908177073-8806e7f04aa9" alt="Burger"></td>
+          <td>Grilled Chicken Burger</td>
+          <td>Juicy grilled chicken with tangy sauces</td>
+          <td>₹199</td>
+        </tr>
+        <tr class="fade-in delay2">
+          <td><img src="https://images.unsplash.com/photo-1606755962779-512d5c5d0d94" alt="Pizza"></td>
+          <td>Margherita Pizza</td>
+          <td>Classic cheese pizza with a crispy base</td>
+          <td>₹349</td>
+        </tr>
+        <tr class="fade-in delay3">
+          <td><img src="https://images.unsplash.com/photo-1525351484163-7529414344d8" alt="Sushi"></td>
+          <td>Sushi Combo</td>
+          <td>Assorted platter with soy & wasabi</td>
+          <td>₹499</td>
+        </tr>
+        <tr class="fade-in delay4">
+          <td><img src="https://images.unsplash.com/photo-1600891964930-a6f83cdaae2e" alt="Dessert"></td>
+          <td>Chocolate Lava Cake</td>
+          <td>Molten lava with vanilla ice cream</td>
+          <td>₹179</td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+
+  <footer class="footer">
+    <p>&copy; 2025 Delish Dine. All rights reserved.</p>
+  </footer>
+
+</body>
+</html>

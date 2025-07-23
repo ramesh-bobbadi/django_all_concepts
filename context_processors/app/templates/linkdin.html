@@ -1,0 +1,55 @@
+{% load static %}
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>LinkedIn Home</title>
+  <link rel="stylesheet" href="{% static 'linkdin.css'%}">
+</head>
+<body>
+
+  <header>
+    <div class="logo">Linked<span>In</span></div>
+    <nav>
+      <a href="#">Home</a>
+      <a href="#">My Network</a>
+      <a href="#">Jobs</a>
+      <a href="#">Messaging</a>
+      <a href="#">Notifications</a>
+    </nav>
+  </header>
+
+  <div class="container">
+    <aside class="sidebar">
+      <img src="profile.jpg" alt="Profile" class="profile-pic">
+      <h2>Ramesh</h2>
+      <p>Frontend Developer</p>
+      <hr>
+      <p><strong>Connections:</strong> 120</p>
+    </aside>
+
+    <main class="feed">
+      <div class="post-box">
+        <input type="text" placeholder="Start a post...">
+        <button>Post</button>
+      </div>
+      {% for item in data %}
+      <div class="post">
+        <h3>{{item.name}}</h3>
+        <p>{{item.project}}</p>
+      </div>
+      {% endfor %}
+    </main>
+
+    <aside class="rightbar">
+      <h3>People You May Know</h3>
+      <ul>
+        <li>Anil Kumar <button>Connect</button></li>
+        <li>Priya Sharma <button>Connect</button></li>
+        <li>Santhosh Reddy <button>Connect</button></li>
+      </ul>
+    </aside>
+  </div>
+
+</body>
+</html>

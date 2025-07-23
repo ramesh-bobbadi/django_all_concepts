@@ -1,0 +1,55 @@
+{% load static %}
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Delish Dine - Restaurant</title>
+<link rel="stylesheet" href="{% static 'styles.css' %}" />
+</head>
+<body>
+
+  <header class="header">
+    <div class="container">
+      <h1 class="logo" >Delish Dine</h1>
+      <nav>
+        <ul class="nav-links">
+          <li><a href="{% url 'homepage' %}">Home</a></li>
+          <li><a href="{% url 'menulist' %}">Menu</a></li>
+          <li><a href="{% url 'aboutpage' %}">About</a></li>
+          <li><a href="{% url 'contactform' %}">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <section class="hero">
+    <div class="hero-text">
+      <h2 style=' color:white '>Delicious Food, Delivered Fresh</h2>
+      <p style=' color:white '>Experience the taste of heaven with our mouth-watering dishes.</p>
+      <a href="{% url 'menupage' %}" class="btn" >View Menu</a>
+    </div>
+  </section>
+
+  <section class="features">
+    <div class="feature">
+      <h3>Fresh Ingredients</h3>
+      <p>We use only the freshest ingredients for our recipes.</p>
+    </div>
+    <div class="feature">
+      <h3>Fast Delivery</h3>
+      <p>Your favorite meals delivered hot and on time.</p>
+    </div>
+    <div class="feature">
+      <h3>Great Ambience</h3>
+      <p>Enjoy dining in a warm and welcoming environment.</p>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <p>&copy; 2025 Delish Dine. All rights reserved.</p>
+  </footer>
+
+</body>
+<script src="{% static 'script.js' %}"></script>
+</html>

@@ -1,0 +1,27 @@
+{% load static %}
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Super Sales</title>
+  <link rel="stylesheet" href="{% static 'styles.css'%}" />
+</head>
+<body>
+  <header class="main-header">
+    <h1>Super Sales</h1>
+    <nav>
+      <ul>
+        <li><a href="{% url 'homepage'%}">Home</a></li>
+        <li><a href="#">Products</a></li>
+        <li><a href="{% url 'dealspage'%}">Deals</a></li>
+        <li><a href="#">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+    {% block section%}{% endblock section %}
+  <footer class="footer">
+    <p>&copy; 2025 Super Sales. All rights reserved.</p>
+  </footer>
+</body>
+</html>
