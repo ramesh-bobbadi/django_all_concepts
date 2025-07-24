@@ -1,3 +1,5 @@
 from django.contrib import admin
+from .models import Student,Stumarks
 
-# Register your models here.
+admin.site.register(Stumarks)
+admin.site.register(Stumarks)

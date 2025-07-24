@@ -1,34 +1,21 @@
 from django.contrib import admin
 from .models import Employee,Manager
-# Register your models here.
 
-
-class Moduleinline(admin.TabularInline):
-    model=Manager
-
-def make_free(modeladmin, request, queryset):
-    queryset.update(dept=0)
+def changedept(modeladmin,request,queryset):
+    queryset.update(dept=10)
     
-def changeloc(modeladmin,request,queryset):
-    queryset.update(emploc='chukkapalli')
-
-
-class PropertiesEmp(admin.ModelAdmin):
+class Properties(admin.ModelAdmin):
     list_display=('empname','empvalue','dept','emploc',)
     list_filter=('dept','empvalue',)
-    search_fields=('dept',)    
-    ordering=('-dept',)
-    readonly_fields=('dept',)
-    list_editable=('dept','emploc',)
-    readonly_fields=('empname',)
-    fieldsets=(('basic info',{'fields':('dept','emploc')}),)
-    # inlines=[Moduleinline]
-    actions=[make_free,changeloc]
-    list_display_links=('empvalue',)
+    list_editable=('emploc',)
+    list_display_links=('dept',)
+    exclude=('emploc','dept',)
+    search_fields=('dept',)
+    
+    actions=[changedept]
     
 
 
-
-    
-admin.site.register(Employee,PropertiesEmp)
+admin.site.register(Employee,Properties,)
 admin.site.register(Manager)
+    
