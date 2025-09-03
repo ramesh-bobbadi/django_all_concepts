@@ -1,0 +1,30 @@
+{% load static %}
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Details</title>
+    <link rel="stylesheet" href="{% static 'styles.css'%}">
+</head>
+<body>
+
+    <h1>Student Information</h1>
+
+    <table>
+        <tr>
+            <th>Student Name</th>
+            <th>Student ID</th>
+            <th>Course</th>
+        </tr>
+        {% for items in studata %}
+          <tr>
+            <td>{{items.stuname}}</td>
+            <td>{{items.sturoll}}</td>
+            <td>Full Stack Python Developer</td>
+        </tr>
+        {%endfor%}
+    </table>
+
+</body>
+</html>

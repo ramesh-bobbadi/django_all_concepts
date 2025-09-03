@@ -1,0 +1,19 @@
+{% load static %}
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>submited</title>
+     <link rel="stylesheet" href="{% static 'styles.css'%}">
+</head>
+<body>
+  <div class='submited'>
+   <h2 style="color: green; font-family: Arial, sans-serif;">
+    ✔ Your message has been successfully submitted. Thank you for contacting us!
+   </h2></br></br>
+   <center><a href="{% url 'home'%}"><button class='btn'>Back To Home</button></a></center>
+</div>
+
+</body>
+</html>

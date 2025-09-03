@@ -1,0 +1,18 @@
+{% load static %}
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Your Page Title</title>
+    <link rel="stylesheet" href="{% static 'styles.css'%}">
+</head>
+<body>
+    <form method='POST' class='form'>
+       {% csrf_token%}
+       {{form.as_p}}
+       <center><button type='submit' class='btn'>Submit</button></center>
+    </from>
+</body>
+</html>
